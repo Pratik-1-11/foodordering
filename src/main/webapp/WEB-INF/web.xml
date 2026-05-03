@@ -9,4 +9,14 @@
         <welcome-file>login</welcome-file>
     </welcome-file-list>
 
+    <!-- Error Pages -->
+    <error-page>
+        <error-code>404</error-code>
+        <location>/WEB-INF/Pages/error.jsp</location>
+    </error-page>
+    <error-page>
+        <error-code>500</error-code>
+        <location>/WEB-INF/Pages/error.jsp</location>
+    </error-page>
+
 </web-app>
